@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revive Touge - Subscribe Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="Rtlogo.ico" alt="Revive Touge Logo" class="logo-img">
+            <span class="logo-text">Revive Touge</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="subscribe.html" class="active">Subscribe Vault</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <h1 class="page-heading">SUBSCRIBE VAULT</h1>
+
+        <!-- 3-Grid Subscription Tiers -->
+        <section class="grid-section">
+            <div class="card">
+                <div class="card-image">
+                    <img src="desc2.jpg" alt="Basic Tier">
+                </div>
+                <h3>Basic</h3>
+                <p>Access to standard thrift listings and community posts. Perfect for casual Y2K car scene enthusiasts.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="prem1.jpg" alt="Premium Tier">
+                </div>
+                <h3>Premium</h3>
+                <p>Early access to vintage racing jackets, exclusive drops, and monthly thrift alerts.</p>
+                <details>
+                    <summary>View Benefits</summary>
+                    <p>Get priority access to rare Y2K car scene clothing and VIP event invites.</p>
+                </details>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="desc1.jpg" alt="Elite Tier">
+                </div>
+                <h3>Elite</h3>
+                <p>Rare car culture items, monthly thrift alerts, and VIP access to exclusive garage sales.</p>
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section class="form-section">
+            <h2 class="form-heading">Become a Member</h2>
+            <form class="member-form">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="tier-select">Membership Tier</label>
+                    <select id="tier-select" name="tier">
+                        <option value="basic">Basic</option>
+                        <option value="premium">Premium</option>
+                        <option value="elite">Elite</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Why join Revive Touge?</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your Y2K car scene passion..."></textarea>
+                </div>
+                <button type="submit" class="submit-button">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Revive Touge - Jack Buttigieg 3.1E</p>
+    </footer>
+
+</body>
+</html>

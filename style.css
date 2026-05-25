@@ -1,0 +1,389 @@
+/* ============================================================
+   FINAL STYLE.CSS - REVIVE TOUGE (BIGGER CARDS)
+   ============================================================ */
+
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+    /* ===== BLACK BACKGROUND WITH PURPLE GLOW ===== */
+    background-color: #000000;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(155, 89, 182, 0.2) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 40%),
+        url('shoppinglist.jpg'),
+        url('shoppinglist.jpg');
+    background-repeat: no-repeat, no-repeat, repeat-y, repeat-y;
+    background-position: center center, center center, left center, right center;
+    background-size: 100% 100%, 100% 100%, 300px auto, 300px auto;
+    background-attachment: fixed;
+    
+    color: #ffffff;
+    position: relative;
+}
+
+/* Dark overlay to dim the decal */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.75);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Ensure content appears above the background */
+header, main, footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #000000;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid transparent;
+    border-image: linear-gradient(135deg, #9b59b6, #ffffff) 1;
+    border-bottom: 2px solid;
+    border-image: linear-gradient(135deg, #9b59b6, #ffffff) 1;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    height: 40px;
+    filter: brightness(0) invert(1);
+}
+
+.logo-text {
+    font-size: 1.2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #9b59b6, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    background: linear-gradient(135deg, #9b59b6, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ===== MAIN ===== */
+main {
+    flex: 1;
+    max-width: 1600px;  /* Increased from 1400px */
+    margin: 0 auto;
+    padding: 20px;
+    width: 100%;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    width: 100%;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.hero-image-container {
+    width: 100%;
+    height: 60vh;  /* Increased from 50vh */
+    min-height: 400px;
+    max-height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-gradient {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 0.3) 30%,
+        rgba(0, 0, 0, 0.7) 60%,
+        rgba(0, 0, 0, 1) 100%
+    );
+    pointer-events: none;
+}
+
+/* ===== 3-GRID SECTION ===== */
+.grid-section {
+    display: flex;
+    gap: 30px;  /* Increased from 20px */
+    margin-top: -50px;
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    border-radius: 12px;  /* Increased from 8px */
+    padding: 25px;  /* Increased from 15px */
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #9b59b6;
+}
+
+/* ===== BIGGER WHITE BOX AND IMAGE ===== */
+.card-image {
+    background-color: #ffffff;
+    border-radius: 8px;
+    height: 350px;  /* Increased from 280px */
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;  /* Increased from 15px */
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card h3 {
+    background: linear-gradient(135deg, #9b59b6, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 1.2rem;  /* Increased from 1rem */
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card p {
+    color: #cccccc;
+    font-size: 1rem;  /* Increased from 0.85rem */
+    line-height: 1.5;
+}
+
+/* ===== PAGE HEADING (Subscribe Page) ===== */
+.page-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #9b59b6, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 40px 0;
+}
+
+/* ===== FORM SECTION ===== */
+.form-section {
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.form-heading {
+    background: linear-gradient(135deg, #9b59b6, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.member-form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #000000;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #9b59b6;
+}
+
+.submit-button {
+    background: linear-gradient(135deg, #9b59b6, #ffffff);
+    color: #000000;
+    border: none;
+    padding: 12px 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: opacity 0.3s;
+}
+
+.submit-button:hover {
+    opacity: 0.8;
+}
+
+/* ===== DETAILS ELEMENT ===== */
+details {
+    margin-top: 10px;
+    text-align: left;
+    padding: 10px;
+    background-color: #000000;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+details summary {
+    cursor: pointer;
+    color: #9b59b6;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+details p {
+    margin-top: 8px;
+    color: #cccccc;
+    font-size: 0.85rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid;
+    border-image: linear-gradient(135deg, #9b59b6, #ffffff) 1;
+    margin-top: 30px;
+    width: 100%;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 0.8rem 1rem;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .grid-section {
+        flex-direction: column;
+        padding: 0;
+    }
+    
+    .hero-image-container {
+        height: 30vh;
+        min-height: 200px;
+    }
+    
+    .grid-section {
+        margin-top: 0;
+    }
+    
+    .card-image {
+        height: 250px;
+    }
+    
+    body {
+        background-size: 100% 100%, 100% 100%, 120px auto, 120px auto;
+    }
+}
